@@ -1,5 +1,3 @@
-# LoPPyIOT
-
 The overall goal of this project is to document the creation of simple Low Power Python IOT devices that meet the following criteria. 
 
 * Low power consumption. 
