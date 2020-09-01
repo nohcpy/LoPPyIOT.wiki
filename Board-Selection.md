@@ -1,4 +1,4 @@
-# Finding a Suitable Board
+## Finding a Suitable Board
 
 I already own or have recently purchased several dev boards capable of running CircuitPython and/or MicroPython.  I knew the first step was going to be finding a suitable board that can meet the criteria of low power, inexpensive, and readily available.  To try and put some numbers to those: I define low power as a board that consumes less than 25µA in deep sleep, including all the components needed to support the processor itself.  Other factors will come into play I am sure but that is where I am starting.  Inexpensive to me is between $5-$20 for the board depending on what is included at that price.  Most commercial home automation devices that I have been willing to purchase are around 20-35 bucks so I want to stay in that range for the total cost of the board, sensors, battery, etc.  Readily available means you can order it from a reputable source constantly.  I realize that most dev boards are not going to be low power friendly and another option would be to design a board to meet my needs.  That may happen down the road but I have hopes of finding something I can just buy and expand for now.
 
