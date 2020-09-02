@@ -1,4 +1,4 @@
-## Multi-Sensor
+## LoPPyIOT Multi-Sensor
 
 
 ## Components
